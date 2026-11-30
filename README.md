@@ -1,49 +1,48 @@
 # TorahRoad.org
-Messianic Blog for learning and growth
 
-### A Messianic Journey Through Scripture, Torah, and Biblical Understanding
+A Messianic biblical publication for Parasha readings, biblical principles, Messianic studies, and respectful dialogue.
 
-TorahRoad is a Messianic blog dedicated to exploring biblical principles, studying the weekly Parasha readings, and encouraging thoughtful dialogue rooted in Scripture.
+## Current starter
 
-## Our Purpose
+- Astro content-driven site
+- Responsive editorial/ministry hybrid design
+- Article collection stored as Markdown in GitHub
+- Initial sections: Home, Parasha, Biblical Principles, Messianic Studies, Biblical Questions, About
+- Decap CMS admin interface scaffold at `/admin`
 
-TorahRoad exists to provide a place where people can examine Scripture, ask meaningful questions, challenge traditional interpretations, and engage in respectful discussions about the teachings and principles found throughout the Bible.
+## Local development
 
-We believe Scripture deserves careful examination, thoughtful study, and honest dialogue.
+```bash
+npm install
+npm run dev
+```
 
-## What You'll Find Here
+Build:
 
-- **Weekly Parasha Readings:** Exploring the Torah portions, Prophets, and Apostolic Writings.
-- **Biblical Principles:** Examining the commandments, teachings, and instructions found in Scripture.
-- **Messianic Perspectives:** Exploring the relationship between Yeshua, the Torah, and the continued relevance of God's Word.
-- **Scriptural Discussions:** Examining traditional interpretations and asking whether they are supported by Scripture.
-- **Community Dialogue:** Encouraging questions, different perspectives, and respectful discussions.
+```bash
+npm run build
+```
 
-## Our Approach
+## GitHub and Cloudflare
 
-We encourage readers to:
-- Examine Scripture within its historical and literary context.
-- Distinguish biblical commandments from later religious traditions.
-- Ask questions rather than accept interpretations without examination.
-- Compare Scripture with Scripture.
-- Engage in respectful dialogue, even when interpretations differ.
+This project is intended for the repository `beitoftruth/torahroad.org`.
 
-Our goal is not simply to tell people what to believe, but to encourage them to study, examine, and develop a deeper understanding of Scripture.
+For a static Astro site on Cloudflare Pages, use:
+- Build command: `npm run build`
+- Build output directory: `dist`
 
-## Join the Dialogue
+Connect the repository to Cloudflare Pages and add `torahroad.org` as the custom domain after the preview deployment is working.
 
-TorahRoad is more than a collection of articles. It is an opportunity to learn together, explore difficult questions, and grow through meaningful conversations about God's Word.
+## Important setup still required
 
-**Read. Examine. Question. Discuss. Grow.**
+1. Configure secure Decap CMS authentication using a GitHub OAuth proxy. Do not put OAuth secrets in browser code or commit them to GitHub.
+2. Configure Cloudflare Turnstile and server-side validation.
+3. Create a Cloudflare D1 database and bind it to the comment API.
+4. Add email verification using a transactional email provider; store credentials only as Cloudflare secrets.
+5. Implement comment moderation, rate limits, reporting, and retention rules before enabling public submissions.
 
-## Website
+The public comment form is intentionally not enabled in this starter. Email verification and human checks must be enforced server-side before accepting comments.
 
-https://torahroad.org
+## Community standard
 
-## Technology
-
-- HTML
-- CSS
-- JavaScript
-- Cloudflare
-- GitHub
+TorahRoad welcomes sincere questions, respectful disagreement, and scripturally supported discussion. Harassment, hate speech, spam, commercial promotion, malicious links, and personal attacks are not permitted.
