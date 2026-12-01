@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TorahRoad.org - Under Construction</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    font-family:'Montserrat', sans-serif;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+    overflow:hidden;
+    background:
+        linear-gradient(rgba(0,0,0,.72),rgba(0,0,0,.72)),
+        url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?fit=crop&w=1800&q=80');
+    background-size:cover;
+    background-position:center;
+}
+
+.overlay{
+    width:min(900px,92%);
+    padding:40px;
+    border-radius:24px;
+    background:rgba(0,0,0,.55);
+    backdrop-filter:blur(8px);
+    border:2px solid rgba(212,175,55,.5);
+    box-shadow:0 0 40px rgba(212,175,55,.25);
+}
+
+.logo{
+    font-family:'Cinzel', serif;
+    font-size:clamp(2.5rem,5vw,4.5rem);
+    color:#f4d03f;
+    text-shadow:0 0 15px rgba(244,208,63,.5);
+    margin-bottom:10px;
+}
+
+.subtitle{
+    font-size:1.15rem;
+    letter-spacing:3px;
+    color:#d6eaf8;
+    margin-bottom:30px;
+    text-transform:uppercase;
+}
+
+.construction-icon{
+    font-size:5rem;
+    margin-bottom:25px;
+    animation:bounce 2s infinite;
+}
+
+@keyframes bounce{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-10px);}
+}
+
+h1{
+    font-family:'Cinzel', serif;
+    font-size:clamp(2rem,4vw,3rem);
+    margin-bottom:20px;
+    color:#f8c471;
+}
+
+.message{
+    font-size:1.2rem;
+    line-height:1.8;
+    max-width:700px;
+    margin:auto;
+    color:#f4f6f7;
+}
+
+.highlight{
+    color:#f4d03f;
+    font-weight:600;
+}
+
+.scripture{
+    margin-top:35px;
+    padding-top:25px;
+    border-top:1px solid rgba(255,255,255,.2);
+    font-style:italic;
+    color:#aed6f1;
+    font-size:1rem;
+}
+
+.progress-container{
+    width:100%;
+    max-width:500px;
+    margin:35px auto 15px;
+}
+
+.progress-bar{
+    height:14px;
+    background:rgba(255,255,255,.15);
+    border-radius:100px;
+    overflow:hidden;
+}
+
+.progress{
+    height:100%;
+    width:78%;
+    border-radius:100px;
+    background:linear-gradient(90deg,#f1c40f,#f39c12);
+    animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+    0%,100%{opacity:1;}
+    50%{opacity:.7;}
+}
+
+.status{
+    margin-top:10px;
+    color:#f8c471;
+    font-weight:600;
+}
+
+.footer{
+    margin-top:35px;
+    font-size:.95rem;
+    color:#d5dbdb;
+}
+
+@media (max-width:768px){
+    .overlay{
+        padding:30px 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="overlay">
+
+    <div class="logo">TorahRoad.org</div>
+
+    <div class="subtitle">
+        Walking the Ancient Path
+    </div>
+
+    <div class="construction-icon">🚧</div>
+
+    <h1>Pardon Our Dust</h1>
+
+    <div class="message">
+        We are currently <span class="highlight">rebuilding TorahRoad.org</span>
+        to provide a better experience and additional resources for those
+        seeking to walk in the teachings of Messiah and the Torah.
+        <br><br>
+        Our construction crew is hard at work behind the scenes, and we expect
+        to be back online within a day or so.
+        <br><br>
+        Thank you for your patience and understanding while we make these
+        improvements.
+    </div>
+
+    <div class="progress-container">
+        <div class="progress-bar">
+            <div class="progress"></div>
+        </div>
+        <div class="status">Site Reconstruction in Progress...</div>
+    </div>
+
+    <div class="scripture">
+        "Stand at the crossroads and look; ask for the ancient paths,
+        ask where the good way is, and walk in it..."
+        <br>
+        — Jeremiah 6:16
+    </div>
+
+    <div class="footer">
+        © 2026 TorahRoad.org • We'll be back soon.
+    </div>
+
+</div>
+
+</body>
+</html>
